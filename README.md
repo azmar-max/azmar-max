@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hey, there 👋
 
 I'm a software engineering student passionate about building modern applications and exploring Artificial Intelligence.
 
@@ -15,4 +15,3 @@ I'm a software engineering student passionate about building modern applications
   <li>Linux</li>
   <li>Git & GitHub</li>
 </ul>
-
